@@ -118,16 +118,10 @@ export const capabilities = [
 export const industries = [
   {
     id: 'coaches',
-    title: 'Coaches & Creators',
+    title: 'EdTech',
     body: 'From your first webinar funnel to your fiftieth cohort launch, we turn expertise into a scalable revenue machine.',
     image: '/images/industry-coaches.gif',
     href: 'https://alttredmiinds.com/coaches/'
-  },
-  {
-    id: 'edtech',
-    title: 'EdTech',
-    body: 'Enrollments, retention, LTV: we speak fluent edtech, engineering growth from first click to course completion.',
-    image: '/images/industry-edtech.jpg',
   },
   {
     id: 'd2c',
