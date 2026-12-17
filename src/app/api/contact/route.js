@@ -51,7 +51,7 @@ export async function POST(request) {
     SMTP_PORT = '465',
     SMTP_USER,
     SMTP_PASS,
-    CONTACT_TO_EMAIL = 'ganesh@alttredmiinds.com',
+    CONTACT_TO_EMAIL = 'sales@alttredmiinds.com',
     CONTACT_FROM_EMAIL,
   } = process.env;
 

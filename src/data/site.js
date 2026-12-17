@@ -6,7 +6,7 @@ export const site = {
   tagline: "We Don't Do Agency. We Do Alchemy",
   description:
     'Data-backed, creative-led growth for brands who want profit, not just impressions and applause.',
-  email: 'ganesh@alttredmiinds.com',
+  email: 'sales@alttredmiinds.com',
   socials: {
     instagram: 'https://www.instagram.com/alttredmiinds',
     linkedin: 'https://www.linkedin.com/company/alttred-miinds/',
